@@ -1,6 +1,6 @@
 {
   "name": "@ghuri/mail",
-  "version": "0.1.0-alpha.0",
+  "version": "0.1.0-alpha.1",
   "description": "Ghuri mail: Django-style email sending (sendMail, EmailMessage, backends for Cloudflare Email, Resend, SMTP, console and tests)",
   "type": "module",
   "license": "MIT",

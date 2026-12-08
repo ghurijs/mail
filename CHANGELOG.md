@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-alpha.1
 
 - Tested against Hono 5 (`hono` dev dependency `^5.0.0`); `engines.node` is `>=22.12`.
 
