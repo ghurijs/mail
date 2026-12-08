@@ -1,6 +1,6 @@
 {
   "name": "@ghuri/mail",
-  "version": "0.1.0-alpha.0",
+  "version": "0.1.0-alpha.1",
   "description": "Ghuri mail: Django-style email sending (sendMail, EmailMessage, backends for Cloudflare Email, Resend, SMTP, console and tests)",
   "type": "module",
   "license": "MIT",
@@ -17,7 +17,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": ["dist", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=22.12" },
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
@@ -34,7 +34,7 @@
     "@biomejs/biome": "^2.6.6",
     "@ghuri/core": "^0.1.0-alpha.1",
     "@types/node": "^24.0.0",
-    "hono": "^4.13.0",
+    "hono": "^5.0.0",
     "tsup": "^8.5.1",
     "typescript": "~5.9.3",
     "vitest": "^5.1.0"
